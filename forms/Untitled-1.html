@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <h1 id="title">Sample Survey Form</h1>
+    <p id="description">Please Answer Truthfully</p>
+    <form id="survey-form">
+        <fieldset>
+            <label id="name-label">Name:</label>
+                 <input id="name" type="text" placeholder="Enter your Name" required/>
+            <label id="email-label">Email:</label>
+                 <input id="email" type="email" placeholder="Enter your Email" required/>
+            <label id="number-label">Age:</label>
+                 <input id="number" type="number" min="1" max="99" placeholder="Enter your Age" required/>
+
+                 <label>Relationship Status</label>
+                 <select id="dropdown">
+                    <option>Select One</option>
+                    <option>Married</option>
+                    <option>Single</option>
+                    <option>Widowed</option>
+                 </select>
+
+                 <label>Are you a Filipino?</label>
+                 <label for="yes">
+                 <input id="yes" name="yes-no" type="radio"> Yes
+                </label>
+                <label for="no">
+                    <input id="yes" name="yes-no" type="radio"> No
+                   </label>
+
+                <label id="hobbies">What sports do you Play?</label>
+                <label for="volleyball">
+                    <input id="volleyball"  type="checkbox" value="1"> Volleyball
+                   </label>
+                   <label for="basketball">
+                    <input id="basketball"  type="checkbox" value="2"> Basketball
+                   </label>
+                   <label for="football">
+                    <input id="football"  type="checkbox" value="3"> Football
+                   </label>
+                   <label for="none">
+                    <input id="none"  type="checkbox" value="4"> None of the Above
+                   </label>
+<label for="suggestions">Suggestion Box:
+<textarea id="suggestions" placeholder="Type here..."></textarea>
+</label>
+        </fieldset>
+        <input type="submit" value="Submit"/>
+    </form>
+</body>
+
+
+</html>
